@@ -1,5 +1,7 @@
 # DevJobs – Next.js
 
+https://devjobs-next.vercel.app/
+
 Mini projeto desenvolvido em **Next.js (App Router)** para listagem de vagas
 front-end e visualização de detalhes por rota dinâmica.
 
