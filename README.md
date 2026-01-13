@@ -19,8 +19,27 @@ front-end e visualização de detalhes por rota dinâmica.
 
 ## 📂 Estrutura (App Router)
 
+app/
+├─ page.tsx
+├─ jobs/
+│ ├─ page.tsx
+│ └─ [id]/
+│ └─ page.tsx
+└─ layout.tsx
 
 ## ▶️ Rodar o projeto localmente
 ```bash
 npm install
 npm run dev
+
+📌 Objetivo
+
+Projeto criado para estudo prático de Next.js, explorando rotas dinâmicas,
+renderização no servidor e boas práticas para aplicações modernas.
+
+
+Salve o arquivo.
+
+
+> “Organizei o projeto usando App Router e documentei no README destacando
+estrutura, rotas dinâmicas e foco em SEO.”
